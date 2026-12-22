@@ -1,0 +1,55 @@
+{
+    "tagName": "article",
+    "childrens": [
+        {
+            "tagName": "a",
+            "href": "/produto/vestido",
+            "childrens": [
+                {
+                    "tagName": "img",
+                    "alt": "Vestido",
+                    "src": "https://res.cloudinary.com/y85tu2va/image/upload/v1790193736/products/1790193736615-580b57fbd9996e24bc43bef1.png.png"
+                }
+            ]
+        },
+        {
+            "tagName": "div",
+            "childrens": [
+                {
+                    "tagName": "div",
+                    "chidrens": [
+                        {
+                            "tagName": "heading",
+                            "level": 2,
+                            "text": "Vestido"
+                        },
+                        {
+                            "tagName": "p",
+                            "text": "Estoque 4"
+                        },
+                        {
+                            "tagName": "p",
+                            "text": "10.000,00 KZ"
+                        }
+
+                    ]
+                },
+                {
+                    "tagName": "div",
+                    "chidrens": [
+                        {
+                            "tagName": "button",
+                            "type": "button",
+                            "text": "Escolher opções"
+                        },
+                        {
+                            "tagName": "a",
+                            "href": "/produto/vestido",
+                            "text": "Ver produto"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
