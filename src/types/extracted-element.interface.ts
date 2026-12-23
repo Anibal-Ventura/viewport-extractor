@@ -6,7 +6,7 @@ import type { ImgElement } from "./img-element.interface.js";
 import type { InputElement } from "./input-element.interface.js";
 import type { ListElement } from "./list-element.interface.js";
 import type { ListItemElement } from "./list-item-element.interface.js";
-import type { ParagraphElement } from "./paragragh-element.interface.js";
+import type { ParagraphElement } from "./paragraph-element.interface.js";
 import type { SpanElement } from "./span-element.interface.js";
 import type { UnknowElement } from "./unknow-element.interface.js";
 

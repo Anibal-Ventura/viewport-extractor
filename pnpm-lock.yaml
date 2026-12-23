@@ -184,6 +184,10 @@ settings:
 importers:
 
   .:
+    dependencies:
+      '@toon-format/toon':
+        specifier: ^4.4.0
+        version: 4.4.0
     devDependencies:
       esbuild:
         specifier: ^0.28.2
@@ -349,6 +353,9 @@ packages:
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
+
+  '@toon-format/toon@4.4.0':
+    resolution: {integrity: sha512-A6UcsVoWbNdhdLNhJbe6JpRlocmf/DZGG57fur3bd8oQtsjBaKWo2hHbOU2zTuy+byUmLIOyP1xJeitopCZzpQ==}
 
   '@typescript/typescript-aix-ppc64@7.1.2':
     resolution: {integrity: sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg==}
@@ -565,6 +572,8 @@ snapshots:
 
   '@esbuild/win32-x64@0.28.2':
     optional: true
+
+  '@toon-format/toon@4.4.0': {}
 
   '@typescript/typescript-aix-ppc64@7.1.2':
     optional: true

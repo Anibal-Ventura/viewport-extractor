@@ -1,14 +1,40 @@
 {
   "name": "viewport-extractor",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Extracts visible page content and structures it into JSON or TOON format, optimizing information density to reduce token consumption in LLMs.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "browser": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
   "scripts": {
+    "build:esm": "esbuild src/index.ts --bundle --platform=browser --format=esm --outfile=dist/index.js",
+    "build:cjs": "esbuild src/index.ts --bundle --platform=browser --format=cjs --outfile=dist/index.cjs",
+    "build:iife": "esbuild src/index.ts --bundle --platform=browser --format=iife --global-name=ViewportExtractor --outfile=dist/viewport-extractor.global.js",
+    "build:types": "tsc --emitDeclarationOnly",
+    "build": "pnpm run build:esm && pnpm run build:cjs && pnpm run build:iife && pnpm run build:types",
+    "prepublishOnly": "pnpm run build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "dom",
+    "viewport",
+    "extractor",
+    "toon",
+    "llm"
+  ],
+  "author": "Aníbal Ventura",
+  "license": "MIT",
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
@@ -17,9 +43,11 @@
     }
   },
   "packageManager": "pnpm@12.30.1",
-  "type": "module",
   "devDependencies": {
     "esbuild": "^0.28.2",
     "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@toon-format/toon": "^4.4.0"
   }
 }

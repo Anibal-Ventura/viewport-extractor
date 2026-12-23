@@ -1,11 +1,14 @@
 import type { AnchorElement } from "../types/anchor-element.interface.js";
 import type { ExtractedElement } from "../types/extracted-element.interface.js";
 import { ElementBuilder } from "./elementBuilder.js";
-import { ignoredTags } from "./ingoredTags.js";
+import { ignoredTags } from "./ignoredTags.js";
 
 export class Scanner {
     
   scan(root: HTMLElement) {
+    if(!root)
+      return [];
+    
     const traverse = (element: HTMLElement): ExtractedElement | null => {
       if(ignoredTags.includes(element.localName))
           return null;

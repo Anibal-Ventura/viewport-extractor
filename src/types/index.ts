@@ -1,0 +1,12 @@
+export type { ExtractedElement } from "./extracted-element.interface.js";
+export type { AnchorElement } from "./anchor-element.interface.js";
+export type { DivElement } from "./div-element.interface.js";
+export type { Form } from "./form-element.interface.js";
+export type { HeadingElement } from "./heading-element.interface.js";
+export type { ImgElement } from "./img-element.interface.js";
+export type { InputElement } from "./input-element.interface.js";
+export type { ListElement } from "./list-element.interface.js";
+export type { ListItemElement } from "./list-item-element.interface.js";
+export type { ParagraphElement } from "./paragraph-element.interface.js";
+export type { SpanElement } from "./span-element.interface.js";
+export type { UnknowElement } from "./unknow-element.interface.js";

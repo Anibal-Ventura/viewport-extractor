@@ -13,6 +13,7 @@ export class ElementBuilder {
       case 'a': {
         const anchor: AnchorElement = {
           tagName: "a",
+          text,
           href: (element as HTMLAnchorElement).href,
           ...children
         };
@@ -24,7 +25,7 @@ export class ElementBuilder {
           tagName: 'form',
           action: (element as HTMLFormElement).action,
           method: (element as HTMLFormElement).method === 'post' ? 'post' : 'get',
-          ...children
+          children: [...children]
           
         }
         return form;
